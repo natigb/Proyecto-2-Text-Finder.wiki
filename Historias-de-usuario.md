@@ -1,0 +1,13 @@
+# Historrias de usuario
+- Yo como usuario quiero buscar texto en archivos para facilitar la lectura de documentos especícos.
+- Yo como usuario quiero una biblioteca para administrar los documentos que voy a leer.
+- Yo como usuario quiero agregar archivos .txt, .pdf y .docx a la biblioteca para mantener control del los archivos que quiero.
+- Yo como usuario quiero agregar caprpetas con archivos a la biblioteca para poder agregar muchos documentos a la vez.
+- Yo como usuario quiero eliminar documentos de la biblioteca para descartar documentos que ya no me interesan.
+- Yo como usuario quiero actualizar documentos que ya habia agregado y modifiqué para poder ver la versión mas actual de mi documento.
+- Yo como usuario quiero poder visulizar los resultados de mi busqueda para poder accesar a los archivos que me interesan.
+- Yo como usuario quiero poder ordenar los resultados de busqueda por nombre de archivo, fecha de creación y tamaño para mayor facilidad de busqueda.
+- Yo como usuario quiero buscar por frase o palabra para poder filtrar los resultados de lo que me interesa. 
+- Yo como usuario quiero poder ver el contexto en el que se encuetra la palabra para poder filtar si me interesa o no. 
+- Yo como usuario quiero poder ver la palabra o frase que busco resaltada del un color para que se facilite mi busqueda. 
+- Yo como usuario quiero que cuando abra el documento ese apareca en la posición de la palabra que busqué.
