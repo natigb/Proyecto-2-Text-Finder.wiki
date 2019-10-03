@@ -1,0 +1,4 @@
+# Modelo Dominio
+![](https://github.com/natigb/Proyecto-2-Text-Finder/blob/master/UML/Modelo%20Dominio.png)
+# Diagrama de clases
+Aqui va el diagrama de clases
