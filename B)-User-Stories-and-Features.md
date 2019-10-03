@@ -11,3 +11,5 @@
 - Yo como usuario quiero poder ver el contexto en el que se encuentra la palabra para poder filtrar si me interesa o no. 
 - Yo como usuario quiero poder ver la palabra o frase que busco resaltada del un color para que se facilite mi búsqueda. 
 - Yo como usuario quiero que cuando abra el documento ese aparezca en la posición de la palabra que busqué.
+
+# Features 
