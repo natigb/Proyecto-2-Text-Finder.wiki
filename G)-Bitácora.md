@@ -8,7 +8,7 @@
 
 
 **Jueves 3 de Octubre**
-- Jose Ale:
+- Jose Ale: Se unen las dos clase lista enlazada, tomando las funciones más útiles.
 - Natalia :
 
 
