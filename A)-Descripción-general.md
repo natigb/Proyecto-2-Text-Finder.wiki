@@ -1,1 +1,1 @@
-Aqui va la descripcion del problema
+El proyecto Text Finder consiste en una aplicación desarrollada en Java que permite al usuario buscar texto en archivos de una biblioteca. La aplicación permite agregar, actualizar y eliminar documentos a la biblioteca que pueden tener formato .pdf .txt o .docx y los resultados de las búsquedas, ya sea por palabra o frase, se pueden ordenar por nombre, fecha y tamaño de archivo y muestran extractos del documento en que se encontró.
