@@ -1,3 +1,3 @@
-#Lista Enlazada Genérica
+# Lista Enlazada Genérica
 
-#Árbol Binario de Búsqueda Genérico 
+# Árbol Binario de Búsqueda Genérico 
