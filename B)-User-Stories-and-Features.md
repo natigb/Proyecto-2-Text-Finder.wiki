@@ -35,5 +35,5 @@
 * Visualizar el documento que se selecciona de los resultados de la busqueda.
 * Posicionar el documento en la palabra o frase con la que se encontró en primer lugar.
 * Resaltar las palabra o frases que se están buscando.
-* Agregar estética
-
+* Implementacion de estética a la interfaz.
+ 
