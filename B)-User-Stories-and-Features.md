@@ -12,6 +12,7 @@
 1. Yo como usuario quiero poder ver la palabra o frase que busco resaltada del un color para que se facilite mi búsqueda. 
 1. Yo como usuario quiero que cuando abra el documento ese aparezca en la posición de la palabra que busqué.
 1. Yo como usuario quiero una interfaz que placentera de ver para tener una mejor experiecia al utilizar el programa.
+1. Yo como usuario quiero que el sistema sea sencillo de utilizar para no perder tiempo intentando comprenderlo.
 
 # Features 
 
