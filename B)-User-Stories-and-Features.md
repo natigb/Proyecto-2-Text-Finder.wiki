@@ -14,21 +14,21 @@
 
 # Features 
 
-### Búsqueda en archivos (User Stories: 1,8,9,10)
+### 1. Búsqueda en archivos (User Stories: 1,8,9,10)
 
 * Buscar por palabra.
 * Buscar por frase.
 * Seleccionar el orden de resultados por tamaño, nombre del archivo o fecha de creación.
 * Muestra del contexto en el que aparece la palabra o frase que se busca.
 
-### Administración de la biblioteca de documentos (User Stories:2,3,4,5,6)
+### 2. Administración de la biblioteca de documentos (User Stories:2,3,4,5,6)
 
 * Agregar documentos documentos a la biblioteca que tengan un formato formato txt, pdf y docx.
 * Agregar carpetas con documentos a la biblioteca que tengan un formato formato txt, pdf y docx.
 * Actualizar documentos agregados previamente.
 * Eliminar documentos de la biblioteca.
 
-### Visualización de documentos (User Interface) (User Stories:7,11,12)
+### 3. Visualización de documentos (User Interface) (User Stories:7,11,12)
 
 * Abrir el documento que se selecciona de los resultados al hacer la búsqueda.
 * Visualizar el documento que se selecciona de los resultados de la busqueda.
