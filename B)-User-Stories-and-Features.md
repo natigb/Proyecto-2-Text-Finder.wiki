@@ -16,7 +16,8 @@
 
 ### Búsqueda en archivos (User Stories: 1,8,9,10)
 
-* Buscar por palabra o por frase.
+* Buscar por palabra.
+* Buscar por frase.
 * Seleccionar el orden de resultados por tamaño, nombre del archivo o fecha de creación.
 * Muestra del contexto en el que aparece la palabra o frase que se busca.
 
