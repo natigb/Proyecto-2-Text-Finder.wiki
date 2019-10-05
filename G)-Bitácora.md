@@ -13,7 +13,7 @@
 
 
 **Viernes 4 de Octubre**
-- Jose Ale:
+- Jose Ale: Pruebas esporadicas de lectura de txt. Setup de Netbeans
 - Natalia :
 
 
