@@ -11,6 +11,7 @@
 1. Yo como usuario quiero poder ver el contexto en el que se encuentra la palabra para poder filtrar si me interesa o no. 
 1. Yo como usuario quiero poder ver la palabra o frase que busco resaltada del un color para que se facilite mi búsqueda. 
 1. Yo como usuario quiero que cuando abra el documento ese aparezca en la posición de la palabra que busqué.
+1. Yo como usuario quiero una interfaz que placentera de ver para tener una mejor experiecia al utilizar el programa.
 
 # Features 
 
@@ -28,10 +29,11 @@
 * Actualizar documentos agregados previamente.
 * Eliminar documentos de la biblioteca.
 
-### 3. Visualización de documentos (User Interface) (User Stories:7,11,12)
+### 3. Visualización de documentos (User Interface) (User Stories:7,11,12,13)
 
 * Abrir el documento que se selecciona de los resultados al hacer la búsqueda.
 * Visualizar el documento que se selecciona de los resultados de la busqueda.
 * Posicionar el documento en la palabra o frase con la que se encontró en primer lugar.
 * Resaltar las palabra o frases que se están buscando.
+* Agregar estética
 
