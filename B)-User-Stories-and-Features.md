@@ -13,3 +13,22 @@
 - Yo como usuario quiero que cuando abra el documento ese aparezca en la posición de la palabra que busqué.
 
 # Features 
+
+### Búsqueda en archivos (User Stories: )
+
+* Buscar por palabra o por frase
+* Seleccionar orden de resultados por tamaño, nombre del archivo y fecha de creacion
+* Muestra del contexto en el que aparece la palabra o frase que se busca
+
+### Administración de la biblioteca de documentos (User Stories: )
+
+* Agregar documentos o carpetas con documentos a la biblioteca que tengan un formato formato txt, pdf y docx
+* Actualizar documentos agregados previamente
+* Eliminar documentos de la biblioteca
+
+### Visualización de documentos (User Stories: )
+
+* Abrir el documento ue se selecciona de los resultados al hacer la búsqueda
+* Posicionar el documento en la palabra o frase con la que se encontró en primer lugar.
+
+### Interfaz de usuario
