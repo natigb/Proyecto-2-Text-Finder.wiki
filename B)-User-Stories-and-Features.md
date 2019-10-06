@@ -7,7 +7,6 @@
 1. Yo como usuario quiero actualizar documentos que ya había agregado y modifiqué para poder ver la versión mas actual de mi documento.
 1. Yo como usuario quiero poder visualizar los resultados de mi búsqueda para poder acceder a los archivos que me interesan.
 1. Yo como usuario quiero poder ordenar los resultados de búsqueda por nombre de archivo, fecha de creación y tamaño para mayor facilidad de búsqueda.
-1. Yo como usuario quiero buscar por frase o palabra para poder filtrar los resultados de lo que me interesa. 
 1. Yo como usuario quiero poder ver el contexto en el que se encuentra la palabra para poder filtrar si me interesa o no. 
 1. Yo como usuario quiero poder ver la palabra o frase que busco resaltada del un color para que se facilite mi búsqueda. 
 1. Yo como usuario quiero que cuando abra el documento ese aparezca en la posición de la palabra que busqué.
@@ -15,7 +14,7 @@
 
 # Features 
 
-### 1. Búsqueda en archivos (User Stories: 1,8,9,10)
+### 1. Búsqueda en archivos (User Stories: 1,8,9)
 
 * Buscar por palabra.
 * Buscar por frase.
@@ -29,7 +28,7 @@
 * Actualizar documentos agregados previamente.
 * Eliminar documentos de la biblioteca.
 
-### 3. Visualización de documentos (User Interface) (User Stories:7,11,12,13)
+### 3. Visualización de documentos (User Interface) (User Stories:7,10,11,12)
 
 * Abrir el documento que se selecciona de los resultados al hacer la búsqueda.
 * Visualizar el documento que se selecciona de los resultados de la busqueda.
