@@ -18,12 +18,12 @@
 
 
 **Sábado 5 de Octubre**
-- Jose Ale:
+- Jose Ale: Rediseño de modelo dominio y repartición de tareas.
 - Natalia :
 
 
 **Domingo 6 de Octubre**
-- Jose Ale:
+- Jose Ale: Pruebas de lectura de pdf con PDFBox, pruebas de encoding y conversion de pdf a txt.
 - Natalia :
 
 
