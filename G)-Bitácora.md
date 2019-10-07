@@ -4,27 +4,27 @@
 
 **Miercoles 2 de Octubre**
 - Jose Ale: Modelo dominio digital y plantilla de documentación.
-- Natalia :
+- Natalia : Descripción general y features
 
 
 **Jueves 3 de Octubre**
 - Jose Ale: Se unen las dos clase lista enlazada, tomando las funciones más útiles.
-- Natalia :
+- Natalia : Investigación de árboles binarios de búsqueda
 
 
 **Viernes 4 de Octubre**
-- Jose Ale: Pruebas esporadicas de lectura de txt. Setup de Netbeans
-- Natalia :
+- Jose Ale: Pruebas esporádicas de lectura de txt. Setup de Netbeans
+- Natalia : No trabajó
 
 
 **Sábado 5 de Octubre**
 - Jose Ale: Rediseño de modelo dominio y repartición de tareas.
-- Natalia :
+- Natalia : Desarrollo de las tareas por historia de usuario
 
 
 **Domingo 6 de Octubre**
 - Jose Ale: Pruebas de lectura de pdf con PDFBox, pruebas de encoding y conversion de pdf a txt.
-- Natalia :
+- Natalia : Pruebas de lectura con documentos PDF, txt y docx y mostrar en pantalla con TextFlow de Javafx, métodos básicos de árboles binarios.
 
 
 **Lunes 7 de Octubre**
