@@ -19,7 +19,7 @@
 
 **Sábado 5 de Octubre**
 - Jose Ale: Rediseño de modelo dominio y repartición de tareas.
-- Natalia : Desarrollo de las tareas por historia de usuario
+- Natalia : Desarrollo de las tareas por historia de usuario y diagrama de criticalidad
 
 
 **Domingo 6 de Octubre**
