@@ -28,12 +28,12 @@
 
 
 **Lunes 7 de Octubre**
-- Jose Ale:
+- Jose Ale: No trabajó
 - Natalia :
 
 
 **Martes 8 de Octubre**
-- Jose Ale:
+- Jose Ale: Plantilla de proyecto, lectura de docx con POI, implementacion del quicksort, tipado de Lista enlazada
 - Natalia :
 
 
