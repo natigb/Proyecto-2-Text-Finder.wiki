@@ -38,7 +38,7 @@
 
 
 **Miercoles 9 de Octubre**
-- Jose Ale:
+- Jose Ale: Arreglos por problemas con merge, copiar documentos, instanciar "document"
 - Natalia :
 
 
