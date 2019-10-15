@@ -43,22 +43,22 @@
 
 
 **Jueves 10 de Octubre**
-- Jose Ale:
+- Jose Ale: No se trabaja
 - Natalia :
 
 
 **Viernes 11 de Octubre**
-- Jose Ale:
+- Jose Ale: Identificacion de pdf,docx y txt. Detectcion y actualizacion por repeticion. Plantilla grafica fxml.
 - Natalia :
 
 
 **Sábado 12 de Octubre**
-- Jose Ale:
+- Jose Ale: Funcion bubble y replanteo para ordenar archivos por size,name,date.
 - Natalia :
 
 
 **Domingo 13 de Octubre**
-- Jose Ale:
+- Jose Ale: Merge y lectura de folders y libreria principal al inicializar el programa.
 - Natalia :
 
 
