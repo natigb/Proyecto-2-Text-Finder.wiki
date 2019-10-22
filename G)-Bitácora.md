@@ -97,12 +97,12 @@
 
 
 **Lunes 21 de Octubre**
-- Jose Ale:
+- Jose Ale: No se trabaja
 - Natalia :
 
 
 **Martes 22 de Octubre**
-- Jose Ale:
+- Jose Ale: Correccion de errores de merge y limpieza gráfica
 - Natalia :
 
 
