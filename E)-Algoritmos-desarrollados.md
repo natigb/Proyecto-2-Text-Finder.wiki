@@ -27,4 +27,4 @@ Si se quiere buscar la frase completa primero se asegura de que esté la primera
 
 Lo primero que hace la función es ordenar la lista de resultados según el criterio de orden especificado por el usuario. En caso de que elija por nombre se va a ejecutar el algoritmo de ordenamiento denominado Quicksort, si se ejecuta el criterio por fecha se utiliza el algoritmo de BubbleSort para ordenarla y si se escoge por tamaño se ordena por medio del RadixSort.
 
-Después de tener la lista ordenada
+Después de tener la lista ordenada revisa si se buscó una frase completa o por palabras, si es la frase completa toma el índice de la primera posición en la que aparece con un getSentenceIndx del documento y si es una palabra llama a listOfPositions(doc, word) de Library  por cada palabra para luego, en ambos casos, llamar un método createResultReference(documento, firstPos, i, size) que agrega un TextFlow con el índice del documento, el nombre del archivo, el contexto de la oración y la oración marcada en color a un vBox de resultados y lo liga a una función que al dar click muestra el documento que se seleccionó.
