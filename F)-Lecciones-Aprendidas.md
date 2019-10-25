@@ -7,7 +7,7 @@
 * Trabajar en ramas separadas mientras sea posible para reducir las posibilidades de errores al integrar las partes.
 * Tener un acuerdo con los contribuyentes del código para no editar funciones que otro puede estar utilizando y crear problemas a alguna de las partes.
 
-***
+
 
 **Problema encontrado:** Trabajo en paralelo en una misma clase puede causar que ambas parten creen o editen una misma función.
 
