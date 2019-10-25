@@ -23,10 +23,12 @@
 
 **Recomendaciones:**
 * Para leer archivos de diferentes formatos se pueden usar librerias. Estas además pueden ser implementadas para infinidad de utilidades.
-* Como existe una cantidad muy grande de librerias, muchas con propositos similares, se recomienda investigar previamente y escoger la libreria de mayor conveniencia.
+* Como existe una cantidad muy grande de librerias, muchas con propositos similares, se recomienda investigar previamente y escoger la librería de mayor conveniencia.
 ## En relación a la interfaz
 
-**Problema encontrado:** Documentacion interna
+**Problema encontrado:** Interfaz poco llamativa
 
 **Recomendaciones:**
+* Java permite utilizar documentos CSS para modificar la estética de los objetos de la interfaz
+* Utilizar una paleta de colores coherente. Existen aplicaciones en línea que pueden generar estas paletas.
 
