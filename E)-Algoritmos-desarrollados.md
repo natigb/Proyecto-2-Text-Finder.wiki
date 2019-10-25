@@ -15,8 +15,16 @@ Cuando se inicializa la aplicación lee todos los archivos de la carpeta destina
 
 # Buscar palabra o frase
 
+### searchAction()
+
 Inicia con el método searchAction(ActionEvent) que toma el texto ingresado por el usuario y primero evalúa si se está buscado una frase completa, o en forma de varias palabras:
  
-Si es en forma de palabras por separado va recorriendo palabra por palabra y llama a la función de Library listOfDocs(word) que lo que hace es llamar a una función del BSTree que encuentra el nodo con esa palabra y retorna una lista enlazada con todos los documentos que contienen la palabra o llave y agrega esa lista a la de docsFound, si no encuentra ningún documento pasa a la siguiente palabra y hace lo mismo y cuando recorre todas las palabras elimina los elementos de la lista de docsFound que se repiten y evalúa: Si la lista está vacía llama al método notFoundEx() que muestra al usuario que no se encontraron resultados y si la lista no está vacía llama al método showResults().
+Si es en forma de palabras por separado va recorriendo palabra por palabra y llama a la función de Library listOfDocs(word) que lo que hace es llamar a una función del BSTree que encuentra el nodo con esa palabra y retorna una lista enlazada con todos los documentos que contienen la palabra o llave y agrega esa lista a la de docsFound ( que se vacía cada nueva búsqueda), si no encuentra ningún documento pasa a la siguiente palabra y hace lo mismo y cuando recorre todas las palabras elimina los elementos de la lista de docsFound que se repiten y evalúa: Si la lista está vacía llama al método notFoundEx() que muestra al usuario que no se encontraron resultados y si la lista no está vacía llama al método showResults().
 
-Si se quiere buscar la frase completa primero se asegura de que esté la primera palabra y si no está llama a noResultsEx(), si la encuentra entonces busca en la lista de DocumentIndex si el Document contiene la oración para lo cual llama al método de Document  searchBySentence(words, positions) que toma un array con cada palabra de la oración que se buscó
+Si se quiere buscar la frase completa primero se asegura de que esté la primera palabra y si no está llama a noResultsEx(), si la encuentra entonces busca en la lista de DocumentIndex si el Document contiene la oración para lo cual llama al método de Document  searchBySentence(words, positions) que toma un array con cada palabra de la oración que se buscó y la lista de posiciones que tiene la primera palabra en el documento. A partir de ellas va comparando las palabras que siguen para saber si coinciden con las que se buscaron y en el momento que no coincida alguna, revisa la siguiente posición de la primera palabra buscada y si no se encuentra la frase completa en ninguna de las posiciones retorna false por lo que después se manda a llamar a noResultsEx(). En cambio si encuentra la frase completa inserta ese documento a la lista de docsFound  y después llama al método showResults()
+
+### showResults()
+
+Lo primero que hace la función es ordenar la lista de resultados según el criterio de orden especificado por el usuario. En caso de que elija por nombre se va a ejecutar el algoritmo de ordenamiento denominado Quicksort, si se ejecuta el criterio por fecha se utiliza el algoritmo de BubbleSort para ordenarla y si se escoge por tamaño se ordena por medio del RadixSort.
+
+Después de tener la lista ordenada
