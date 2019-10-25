@@ -24,6 +24,11 @@
 **Recomendaciones:**
 * Para leer archivos de diferentes formatos se pueden usar librerias. Estas además pueden ser implementadas para infinidad de utilidades.
 * Como existe una cantidad muy grande de librerias, muchas con propositos similares, se recomienda investigar previamente y escoger la librería de mayor conveniencia.
+
+**Problema encontrado:** Problemas con tildes por encriptado
+
+**Recomendaciones:**
+* Utilizar un método de encrptación que soporte los caracteres que se desea utilizar.
 ## En relación a la interfaz
 
 **Problema encontrado:** Interfaz poco llamativa
