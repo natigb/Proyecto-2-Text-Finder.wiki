@@ -22,11 +22,11 @@
 **Problema encontrado:** Leer archivos que no sean .txt 
 
 **Recomendaciones:**
-*Para leer archivos de diferentes formatos se pueden usar librerias. Estas además pueden ser implementadas para infinidad de utilidades.
-*Como existe una cantidad muy grande de librerias, muchas con propositos similares, se recomienda investigar previamente y escoger la libreria de mayor conveniencia.
+* Para leer archivos de diferentes formatos se pueden usar librerias. Estas además pueden ser implementadas para infinidad de utilidades.
+* Como existe una cantidad muy grande de librerias, muchas con propositos similares, se recomienda investigar previamente y escoger la libreria de mayor conveniencia.
 ## En relación a la interfaz
 
-**Problema encontrado:** 
+**Problema encontrado:** Documentacion interna
 
 **Recomendaciones:**
 
