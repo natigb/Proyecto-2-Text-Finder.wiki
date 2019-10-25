@@ -36,5 +36,5 @@
 **Recomendaciones:**
 * Java permite utilizar documentos CSS para modificar la estética de los objetos de la interfaz
 * Utilizar una paleta de colores coherente. Existen aplicaciones en línea que pueden generar estas paletas.
-Adios
+
 
