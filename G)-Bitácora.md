@@ -63,12 +63,12 @@
 
 
 **Lunes 14 de Octubre**
-- Jose Ale:
+- Jose Ale : No se trabaja 
 - Natalia : Inicio del método para eliminar documentos en un árbol
 
 
 **Martes 15 de Octubre**
-- Jose Ale:
+- Jose Ale: Se crea una funcion que elimina los signos de puntuacion en un string
 - Natalia : Se termina la función de eliminar documentos en un árbol
 
 **Miercoles 16 de Octubre**
@@ -76,22 +76,22 @@
 - Natalia : Eliminación de documentos de la biblioteca y pruebas para resaltar las palabras al abrir el documento
 
 **Jueves 17 de Octubre**
-- Jose Ale:
+- Jose Ale: Comienzo que busqueda de frases
 - Natalia : Se resaltan las palabras buscadas al abrir el documento
 
 
 **Viernes 18 de Octubre**
-- Jose Ale:
+- Jose Ale: Continua busqueda por frases
 - Natalia : No se trabaja en el código
 
 
 **Sábado 19 de Octubre**
-- Jose Ale:
+- Jose Ale: Busqueda por frases casi funcional
 - Natalia : No se trabaja en el código
 
 
 **Domingo 20 de Octubre**
-- Jose Ale:
+- Jose Ale: No se trabaja
 - Natalia : Prubas e investigación para posicionar el scroll
 
 
@@ -106,15 +106,15 @@
 
 
 **Miercoles 23 de Octubre**
-- Jose Ale:
+- Jose Ale: Comienzo de estetica
 - Natalia : Se termina la función del scroll, se trabaja en documentación
 
 
 **Jueves 24 de Octubre**
-- Jose Ale:
+- Jose Ale: Busqueda de listas de palabras y frases
 - Natalia : Javadoc y arreglos mínimos de algunas funciones
 
 
 **Viernes 25 de Octubre**
-- Jose Ale:
+- Jose Ale: Generar javadoc, estetica
 - Natalia :
