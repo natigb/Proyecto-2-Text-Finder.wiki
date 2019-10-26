@@ -117,4 +117,4 @@
 
 **Viernes 25 de Octubre**
 - Jose Ale: Generar javadoc, estetica
-- Natalia :
+- Natalia : Actualizar documentos y eliminación de código innecesario
